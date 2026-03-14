@@ -1,0 +1,24 @@
+complaint_text,category
+Road has many potholes and it is dangerous to drive,potholes
+Huge pothole near the main street,potholes
+Potholes everywhere on this road,potholes
+Broken road surface with deep potholes,potholes
+Garbage piled up near the park,garbage
+Waste not collected for days,garbage
+Dump yard smell and garbage on street,garbage
+Garbage accumulation in the lane,garbage
+Open manhole cover on the sidewalk,open_manhole
+Manhole is open and very dangerous,open_manhole
+Uncovered manhole near the crossing,open_manhole
+Open manhole in the middle of the road,open_manhole
+Road condition is normal,road_normal
+Road is fine and smooth,road_normal
+No issues with the road,road_normal
+Road is in good condition,road_normal
+Street light is not working,streetlight_bad
+Lamp post broken and dark,streetlight_bad
+No streetlight in the lane,streetlight_bad
+Street lights are faulty,streetlight_bad
+Street lights are working well,streetlight_good
+Good lighting on the road,streetlight_good
+All streetlights functional,streetlight_good

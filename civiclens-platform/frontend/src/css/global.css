@@ -1,0 +1,236 @@
+/* CivicLens – Municipal portal. Full-width, institutional, information-centric. */
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #1a1a1a;
+  background: #f5f5f5;
+}
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+a {
+  color: #0d47a1;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+button, input, select, textarea {
+  font-family: inherit;
+  font-size: inherit;
+}
+.app-main {
+  flex: 1;
+  width: 100%;
+  max-width: 100%;
+  padding: 1.5rem 2rem;
+}
+
+/* Navigation – full-width, fixed top */
+.nav-wrap {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  width: 100%;
+  background: #1a365d;
+  color: #fff;
+  border-bottom: 2px solid #2c5282;
+}
+.nav-inner {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  min-height: 56px;
+}
+.nav-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.nav-brand .title {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+.nav-brand .subtitle {
+  font-size: 0.8rem;
+  opacity: 0.9;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+.nav-links a, .nav-links button {
+  color: #e2e8f0;
+  padding: 0.5rem 0.75rem;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 4px;
+}
+.nav-links a:hover, .nav-links button:hover {
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+  text-decoration: none;
+}
+
+/* Panels – rectangular, structured */
+.panel {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1rem;
+}
+.panel h2 {
+  margin: 0 0 0.75rem 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+.section-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 0 0 1rem 0;
+  color: #1a1a1a;
+}
+
+/* Forms */
+.form-group {
+  margin-bottom: 1rem;
+}
+.form-group label {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-weight: 500;
+  color: #333;
+}
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.form-group textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+.btn {
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  font-weight: 500;
+}
+.btn-primary {
+  background: #1a365d;
+  color: #fff;
+  border-color: #1a365d;
+}
+.btn-primary:hover {
+  background: #2c5282;
+}
+.btn-secondary {
+  background: #e2e8f0;
+  color: #1a1a1a;
+  border-color: #cbd5e0;
+}
+.btn-secondary:hover {
+  background: #cbd5e0;
+}
+
+/* Grid layout for two-column complaint form */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+@media (max-width: 900px) {
+  .form-grid { grid-template-columns: 1fr; }
+}
+
+/* Badges */
+.badge {
+  display: inline-block;
+  padding: 0.2rem 0.5rem;
+  font-size: 0.8rem;
+  border-radius: 4px;
+  font-weight: 500;
+}
+.badge-registered { background: #e3f2fd; color: #1565c0; }
+.badge-progress { background: #fff3e0; color: #e65100; }
+.badge-resolved { background: #e8f5e9; color: #2e7d32; }
+.badge-category { background: #f5f5f5; color: #424242; }
+.badge-priority-high { background: #ffebee; color: #c62828; }
+.badge-priority-medium { background: #fff8e1; color: #f57f17; }
+.badge-priority-low { background: #e8f5e9; color: #2e7d32; }
+
+/* Civic feed cards */
+.feed-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1rem;
+}
+.feed-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.feed-card .card-title { font-weight: 600; margin: 0; }
+.feed-card .card-meta { font-size: 0.85rem; color: #666; }
+.feed-card .card-thumb {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 4px;
+  background: #eee;
+}
+
+/* Tables */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.data-table th, .data-table td {
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid #e0e0e0;
+}
+.data-table th {
+  font-weight: 600;
+  background: #f8f9fa;
+}
+
+/* Stats panels */
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+.stat-panel {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  padding: 1rem;
+}
+.stat-panel .value { font-size: 1.5rem; font-weight: 600; }
+.stat-panel .label { font-size: 0.85rem; color: #666; }

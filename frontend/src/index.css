@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Light mode: black text on light background */
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  background: #f8fafc;
+  color: #000000;
+}
+
+/* Dark mode: white text on dark background */
+html.dark body {
+  background: #0f172a;
+  color: #ffffff;
+}
+
+/* Ensure inputs and content are always readable */
+input, textarea, select {
+  color: #000000;
+  background-color: #fff;
+}
+
+html.dark input,
+html.dark textarea,
+html.dark select {
+  color: #ffffff;
+  background-color: #1e293b;
+  border-color: #475569;
+}
+
+/* Dark mode: make muted/secondary text visible (light gray) */
+html.dark .text-slate-400,
+html.dark .text-slate-500,
+html.dark .text-slate-600 {
+  color: #e2e8f0 !important;
+}
+
+/* Light mode: keep muted text dark enough to read */
+.text-slate-500 {
+  color: #374151;
+}
+
+.text-slate-400 {
+  color: #4b5563;
+}
